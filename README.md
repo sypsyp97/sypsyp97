@@ -1,4 +1,4 @@
-I am Yipeng Sun (孙熠芃), a senior AI engineer at [NXAI](https://www.nx-ai.com) in Linz, Austria. I build embodied intelligence for robots. My PhD research at FAU Erlangen-Nürnberg is about medical imaging and computed tomography reconstruction.
+I am Yipeng Sun (孙熠芃), a senior AI engineer at [NXAI](https://www.nx-ai.com) in Austria. I build embodied intelligence for robots. My PhD research at FAU Erlangen-Nürnberg is about medical imaging and computed tomography reconstruction.
 
 ## 🛠️ What I build
 
