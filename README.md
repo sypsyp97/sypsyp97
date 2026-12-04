@@ -10,6 +10,7 @@ Hi I'm Yipeng, a senior AI engineer building embodied AI at [NXAI](https://www.n
 
 ## 🤝 Merged PRs in other projects
 
+- **[NVIDIA/cuda-rust #1797](https://github.com/NVIDIA/cuda-rust/pull/1797)**: `cuda-device` gets the `Bf16` and `Bf16x2` value types for GPU code.
 - **[dora-rs/dora #4142](https://github.com/dora-rs/dora/pull/4142)**: The daemon restores the runtime parameters when a node restarts.
 - **[rtk-ai/rtk #4066](https://github.com/rtk-ai/rtk/pull/4066)**: `rtk read` shows the raw bytes when a file is not valid UTF-8.
 - **[youssofal/MTPLX #433](https://github.com/youssofal/MTPLX/pull/433)**: The server accepts the OpenAI `reasoning_effort` values that mean "off".
